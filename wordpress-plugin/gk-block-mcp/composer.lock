@@ -82,12 +82,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:GravityKit/Foundation.git",
-                "reference": "5a299f5ee099cd09e576ac9994911b797b633e5e"
+                "reference": "489f4f18478034317fe9cb346ab2835a23fd3084"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/5a299f5ee099cd09e576ac9994911b797b633e5e",
-                "reference": "5a299f5ee099cd09e576ac9994911b797b633e5e",
+                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/489f4f18478034317fe9cb346ab2835a23fd3084",
+                "reference": "489f4f18478034317fe9cb346ab2835a23fd3084",
                 "shasum": ""
             },
             "require": {
@@ -169,9 +169,10 @@
                     "@php tools/strauss.phar"
                 ],
                 "test:unit": [
-                    "@php vendor/bin/pest --group=unit --no-coverage --exclude-group=abilities,logger-framework",
+                    "@php vendor/bin/pest --group=unit --no-coverage --exclude-group=abilities,logger-framework,notice-renderer",
                     "@php vendor/bin/pest --group=abilities --no-coverage",
-                    "@php vendor/bin/pest tests/Unit/Logger/FrameworkLogStorageTest.php --no-coverage"
+                    "@php vendor/bin/pest tests/Unit/Logger/FrameworkLogStorageTest.php --no-coverage",
+                    "@php vendor/bin/pest tests/Unit/Notices/NoticeRendererTest.php --no-coverage"
                 ],
                 "post_update_install": [
                     "@php scripts/post-install.php"
@@ -197,10 +198,10 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/GravityKit/Foundation/tree/v1.42.0",
+                "source": "https://github.com/GravityKit/Foundation/tree/v1.43.0",
                 "issues": "https://github.com/GravityKit/Foundation/issues"
             },
-            "time": "2026-11-19T17:05:38+00:00"
+            "time": "2026-11-26T16:19:20+00:00"
         },
         {
             "name": "illuminate/container",
