@@ -38,8 +38,9 @@ anchors:
 
   default_job_config: &default_job_config
     working_directory: /home/circleci/project
+    resource_class: medium.gen3
     machine:
-      image: default
+      image: ubuntu-2604:current
 
 jobs:
   build_package_release:
