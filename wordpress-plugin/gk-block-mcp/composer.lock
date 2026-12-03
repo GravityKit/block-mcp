@@ -82,12 +82,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:GravityKit/Foundation.git",
-                "reference": "489f4f18478034317fe9cb346ab2835a23fd3084"
+                "reference": "ca7a6b4bea4192c879c850e213c12974d6532182"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/489f4f18478034317fe9cb346ab2835a23fd3084",
-                "reference": "489f4f18478034317fe9cb346ab2835a23fd3084",
+                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/ca7a6b4bea4192c879c850e213c12974d6532182",
+                "reference": "ca7a6b4bea4192c879c850e213c12974d6532182",
                 "shasum": ""
             },
             "require": {
@@ -198,10 +198,10 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/GravityKit/Foundation/tree/v1.43.0",
+                "source": "https://github.com/GravityKit/Foundation/tree/v1.43.1",
                 "issues": "https://github.com/GravityKit/Foundation/issues"
             },
-            "time": "2026-11-26T16:19:20+00:00"
+            "time": "2026-12-03T21:13:37+00:00"
         },
         {
             "name": "illuminate/container",
