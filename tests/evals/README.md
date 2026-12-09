@@ -1,8 +1,11 @@
 # Block MCP — AI evals + benchmarks
 
 Live AI evaluation harness for the block-mcp tool surface. Each scenario
-hands a natural-language task to an Anthropic model, lets it call the same
-tool definitions production agents see, and grades the resulting block tree.
+hands a natural-language task to Claude through the Claude Code CLI
+(`claude -p`, on the signed-in Claude account, never an API key), lets it call
+the same tool definitions production agents see, and grades the resulting
+block tree. The runner serves those tools from a local MCP server it hosts on
+127.0.0.1, backed by the in-memory fixture.
 
 No live WordPress is touched at eval time — everything runs against a saved
 `get_page_blocks` fixture.
@@ -16,7 +19,7 @@ tests/evals/
 ├── lib/
 │   ├── fixture-store.ts   # in-memory fake of the WP REST surface
 │   ├── tools.ts           # tool defs reused from src/tools/*.ts
-│   └── runner.ts          # Anthropic SDK loop + grading
+│   └── runner.ts          # claude -p + local MCP tool server + grading
 ├── scenarios/
 │   └── index.ts           # one entry per scenario; prompt + assertion
 ├── scripts/
@@ -31,11 +34,16 @@ tests/evals/
 # One-time refresh of the fixture (requires GK_* env vars).
 npm run eval:fixture-refresh
 
-# Run all scenarios. Requires ANTHROPIC_API_KEY. Defaults to claude-haiku-4-5.
-ANTHROPIC_API_KEY=... npm run eval
+# Run all scenarios. Needs the Claude Code CLI signed in to a Claude account;
+# ANTHROPIC_API_KEY is removed from its env, and a run fails if the CLI reports
+# an API key as its auth source. Defaults to claude-haiku-4-5.
+npm run eval
 
 # Override model.
-ANTHROPIC_API_KEY=... EVAL_MODEL=claude-sonnet-4-6 npm run eval
+EVAL_MODEL=claude-sonnet-4-6 npm run eval
+
+# Run some scenarios only; writes results/partial.json, not baseline.json.
+EVAL_ONLY=append-paragraph-at-end npm run eval
 ```
 
 ## What gets committed
