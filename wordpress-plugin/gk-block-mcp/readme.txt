@@ -1,10 +1,10 @@
 === GK Block API ===
 Contributors: gravitykit, katzwebservices
 Tags: blocks, rest-api, gutenberg, mcp, ai
-Requires at least: 6.0
-Tested up to: 7.1
-Requires PHP: 7.4
-Stable tag: 2.2.1
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 7.4.0
+Stable tag: 2.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -119,6 +119,30 @@ Visit Settings → Block MCP. Set the score for a namespace to less than 10 to m
 `uninstall.php` deletes all plugin options and transients (`gk_block_api_preferences`, `gk_block_api_post_types_allowlist`, `gk_block_api_storage_modes`, the manual dual-storage list, the inventory cache, and per-post rate-limit transients). Post content and revisions are not touched.
 
 == Changelog ==
+
+= 2.3.0 on December 10, 2026 =
+
+This release adds support for sites behind Cloudflare Access and other login gateways, fixes connection and Code Block Pro issues, and includes a security fix.
+
+**Note: Block MCP now requires WordPress 6.5 or newer.**
+
+#### 🚀 Added
+* Connecting to sites behind Cloudflare Access or another login gateway: set `WORDPRESS_CUSTOM_HEADERS` to the headers the gateway requires, and they are sent when connecting and with every tool call.
+
+#### 🔒 Security
+* Improved security when a site redirects a request to another address.
+
+#### 🐛 Fixed
+* Tool calls gave an unclear error when a login gateway or security plugin answered in place of WordPress.
+* After you approved `connect` in the browser, the tab said "Connected" before the connection finished.
+* Code Block Pro blocks written through Block MCP showed plain text in the page's own text color instead of the theme's code color, such as dark gray on a navy code background.
+* Code Block Pro blocks written through Block MCP showed in a wider fallback font instead of their code font, so line numbers 10 and up broke onto two lines.
+
+#### 💻 Developer Updates
+* Tool errors use the `gateway_page` code when something in front of WordPress answers a request.
+
+#### 🔧 Updated
+* [Foundation](https://www.gravitykit.com/foundation/) to version 1.44.0.
 
 = 2.2.1 on August 20, 2026 =
 

@@ -82,12 +82,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:GravityKit/Foundation.git",
-                "reference": "a6f4a04ae49f02a4c42ac7c8e32b05f543302e23"
+                "reference": "1ada0567ce3b8b81af2bdef7445cfc7c25b114ac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/a6f4a04ae49f02a4c42ac7c8e32b05f543302e23",
-                "reference": "a6f4a04ae49f02a4c42ac7c8e32b05f543302e23",
+                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/1ada0567ce3b8b81af2bdef7445cfc7c25b114ac",
+                "reference": "1ada0567ce3b8b81af2bdef7445cfc7c25b114ac",
                 "shasum": ""
             },
             "require": {
@@ -151,7 +151,8 @@
                     "GravityKit\\Foundation\\": "src"
                 },
                 "files": [
-                    "src/Scheduler/Loader.php"
+                    "src/Scheduler/Loader.php",
+                    "src/Autoload/moved-classes.php"
                 ]
             },
             "scripts": {
@@ -168,8 +169,11 @@
                     "@php tools/strauss.phar"
                 ],
                 "test:unit": [
-                    "@php vendor/bin/pest --group=unit --no-coverage --exclude-group=abilities",
-                    "@php vendor/bin/pest --group=abilities --no-coverage"
+                    "@php vendor/bin/pest --group=unit --no-coverage --exclude-group=abilities,logger-framework,notice-renderer,gravityforms-stubs",
+                    "@php vendor/bin/pest --group=abilities --no-coverage",
+                    "@php vendor/bin/pest tests/Unit/Logger/FrameworkLogStorageTest.php --no-coverage",
+                    "@php vendor/bin/pest tests/Unit/Notices/NoticeRendererTest.php --no-coverage",
+                    "@php vendor/bin/pest --group=gravityforms-stubs --no-coverage"
                 ],
                 "post_update_install": [
                     "@php scripts/post-install.php"
@@ -195,10 +199,10 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/GravityKit/Foundation/tree/v1.30.0",
+                "source": "https://github.com/GravityKit/Foundation/tree/v1.44.0",
                 "issues": "https://github.com/GravityKit/Foundation/issues"
             },
-            "time": "2026-08-20T21:19:27+00:00"
+            "time": "2026-12-10T14:52:15+00:00"
         },
         {
             "name": "illuminate/container",
@@ -830,16 +834,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.38.2",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6",
-                "reference": "d3d318bad5e7a1bfbd026009c8bfb8d8f99ae6b6",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -891,7 +895,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.38.2"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -911,7 +915,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-27T06:59:30+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php70",
@@ -983,16 +987,16 @@
         },
         {
             "name": "trustedlogin/client",
-            "version": "v1.10.1",
+            "version": "v1.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/trustedlogin/client.git",
-                "reference": "eb0a19213cafc0e28ae183b510369d3ae71a6b79"
+                "reference": "e5e4ba6eacc6f8809a00ab9735c086c21ce7996e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/trustedlogin/client/zipball/eb0a19213cafc0e28ae183b510369d3ae71a6b79",
-                "reference": "eb0a19213cafc0e28ae183b510369d3ae71a6b79",
+                "url": "https://api.github.com/repos/trustedlogin/client/zipball/e5e4ba6eacc6f8809a00ab9735c086c21ce7996e",
+                "reference": "e5e4ba6eacc6f8809a00ab9735c086c21ce7996e",
                 "shasum": ""
             },
             "require": {
@@ -1043,9 +1047,9 @@
             ],
             "support": {
                 "issues": "https://github.com/trustedlogin/client/issues",
-                "source": "https://github.com/trustedlogin/client/tree/v1.10.1"
+                "source": "https://github.com/trustedlogin/client/tree/v1.11.0"
             },
-            "time": "2026-05-13T03:36:55+00:00"
+            "time": "2026-09-24T20:09:16+00:00"
         },
         {
             "name": "woocommerce/action-scheduler",

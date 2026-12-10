@@ -3,15 +3,15 @@
  * Plugin Name: Block MCP by GravityKit
  * Plugin URI: https://www.gravitykit.com/wordpress-block-mcp/
  * Description: Lets an AI assistant (Claude, Cursor) safely create and edit your WordPress content over the Model Context Protocol (MCP).
- * Version: 2.2.1
+ * Version: 2.3.0
  * Author: GravityKit
  * Author URI: https://www.gravitykit.com
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: gk-block-mcp
  * Domain Path: /languages
- * Requires PHP: 7.4
- * Requires at least: 6.0
+ * Requires PHP: 7.4.0
+ * Requires at least: 6.5
  *
  * @package GravityKit\BlockMCP
  */
@@ -35,7 +35,7 @@ if ( ! defined( 'GK_BLOCK_MCP_DISABLE_FOUNDATION' ) ) {
 	}
 }
 
-define( 'GK_BLOCK_MCP_VERSION', '2.2.1' );
+define( 'GK_BLOCK_MCP_VERSION', '2.3.0' );
 define( 'GK_BLOCK_MCP_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'GK_BLOCK_MCP_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
