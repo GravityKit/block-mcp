@@ -2,9 +2,9 @@
 Contributors: gravitykit, katzwebservices
 Tags: blocks, rest-api, gutenberg, mcp, ai
 Requires at least: 6.5
-Tested up to: 7.1.4
+Tested up to: 7.2
 Requires PHP: 7.4.0
-Stable tag: 2.2.1
+Stable tag: 2.3.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -120,27 +120,28 @@ Visit Settings → Block MCP. Set the score for a namespace to less than 10 to m
 
 == Changelog ==
 
-= develop =
+= 2.3.0 on December 10, 2026 =
+
+This release adds support for sites behind Cloudflare Access and other login gateways, fixes connection and Code Block Pro issues, and includes a security fix.
+
+**Note: Block MCP now requires WordPress 6.5 or newer.**
 
 #### 🚀 Added
+* Connecting to sites behind Cloudflare Access or another login gateway: set `WORDPRESS_CUSTOM_HEADERS` to the headers the gateway requires, and they are sent when connecting and with every tool call.
 
-* Block MCP can now reach sites behind Cloudflare Access or another login gateway. Set `WORDPRESS_CUSTOM_HEADERS` to the headers the gateway requires, and they are sent when connecting and with every tool call.
+#### 🔒 Security
+* Improved security when a site redirects a request to another address.
 
 #### 🐛 Fixed
-
-* Tool calls now return a clear error when a login gateway or security plugin answers in place of WordPress.
-* After you approve `connect` in the browser, the tab no longer says "Connected" before the connection finishes. It now asks you to check the terminal, which shows whether the connection succeeded.
-* WordPress credentials are no longer sent when a site redirects a request to another subdomain.
-* Code Block Pro blocks written through Block MCP now show their text in the theme's code color. Before, plain text in them could take the page's own text color, such as dark gray on a navy code background.
-* Code Block Pro blocks written through Block MCP now load their code font. Before, they showed in a wider fallback font, and line numbers 10 and up broke onto two lines.
+* Tool calls gave an unclear error when a login gateway or security plugin answered in place of WordPress.
+* After you approved `connect` in the browser, the tab said "Connected" before the connection finished.
+* Code Block Pro blocks written through Block MCP showed plain text in the page's own text color instead of the theme's code color, such as dark gray on a navy code background.
+* Code Block Pro blocks written through Block MCP showed in a wider fallback font instead of their code font, so line numbers 10 and up broke onto two lines.
 
 #### 💻 Developer Updates
-
-* Tool errors now use the `gateway_page` code when something in front of WordPress answers a request.
+* Tool errors use the `gateway_page` code when something in front of WordPress answers a request.
 
 #### 🔧 Updated
-
-* The minimum required WordPress version is now 6.5.
 * [Foundation](https://www.gravitykit.com/foundation/) to version 1.44.0.
 
 = 2.2.1 on August 20, 2026 =
