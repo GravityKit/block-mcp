@@ -141,8 +141,15 @@ This release adds support for sites behind Cloudflare Access and other login gat
 #### 💻 Developer Updates
 * Tool errors use the `gateway_page` code when something in front of WordPress answers a request.
 
+#### 🚀 Added
+* Other plugins can now show the assistant notes about a page, such as "a staged copy of this page is waiting; edit that instead", and can stop the assistant's edit to a page before it happens, with a message that says what to do instead.
+
 #### 🔧 Updated
 * [Foundation](https://www.gravitykit.com/foundation/) to version 1.44.0.
+
+#### 💻 Developer Updates
+* Added the `gk/block-mcp/post/notices` filter: notes returned as `notices` on `get_page_blocks`, `get_post_info` and `resolve_url`.
+* Added the `gk/block-mcp/post/pre-write` action: add an error to the `WP_Error` it passes to refuse a block edit, `update_post` or Yoast SEO write to a post. A later callback cannot undo an earlier refusal, and a callback that throws refuses the write. Saving block refs during a read is skipped while writes to the post are refused.
 
 = 2.2.1 on August 20, 2026 =
 
