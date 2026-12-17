@@ -120,6 +120,12 @@ Visit Settings → Block MCP. Set the score for a namespace to less than 10 to m
 
 == Changelog ==
 
+= develop =
+
+#### 🔧 Updated
+
+* [Foundation](https://www.gravitykit.com/foundation/) to version 1.45.1.
+
 = 2.3.0 on December 10, 2026 =
 
 This release adds support for sites behind Cloudflare Access and other login gateways, fixes connection and Code Block Pro issues, and includes a security fix.

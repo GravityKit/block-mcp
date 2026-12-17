@@ -82,12 +82,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:GravityKit/Foundation.git",
-                "reference": "1ada0567ce3b8b81af2bdef7445cfc7c25b114ac"
+                "reference": "b5af5745cd489c178d628c44310ad98aa603982b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/1ada0567ce3b8b81af2bdef7445cfc7c25b114ac",
-                "reference": "1ada0567ce3b8b81af2bdef7445cfc7c25b114ac",
+                "url": "https://api.github.com/repos/GravityKit/Foundation/zipball/b5af5745cd489c178d628c44310ad98aa603982b",
+                "reference": "b5af5745cd489c178d628c44310ad98aa603982b",
                 "shasum": ""
             },
             "require": {
@@ -199,10 +199,10 @@
                 }
             ],
             "support": {
-                "source": "https://github.com/GravityKit/Foundation/tree/v1.44.0",
+                "source": "https://github.com/GravityKit/Foundation/tree/v1.45.1",
                 "issues": "https://github.com/GravityKit/Foundation/issues"
             },
-            "time": "2026-12-10T14:52:15+00:00"
+            "time": "2026-12-17T04:07:39+00:00"
         },
         {
             "name": "illuminate/container",
@@ -987,16 +987,16 @@
         },
         {
             "name": "trustedlogin/client",
-            "version": "v1.11.0",
+            "version": "v1.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/trustedlogin/client.git",
-                "reference": "e5e4ba6eacc6f8809a00ab9735c086c21ce7996e"
+                "reference": "86b2c7f9897bb242f4151753bd0d4c2df5cff8f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/trustedlogin/client/zipball/e5e4ba6eacc6f8809a00ab9735c086c21ce7996e",
-                "reference": "e5e4ba6eacc6f8809a00ab9735c086c21ce7996e",
+                "url": "https://api.github.com/repos/trustedlogin/client/zipball/86b2c7f9897bb242f4151753bd0d4c2df5cff8f6",
+                "reference": "86b2c7f9897bb242f4151753bd0d4c2df5cff8f6",
                 "shasum": ""
             },
             "require": {
@@ -1047,9 +1047,9 @@
             ],
             "support": {
                 "issues": "https://github.com/trustedlogin/client/issues",
-                "source": "https://github.com/trustedlogin/client/tree/v1.11.0"
+                "source": "https://github.com/trustedlogin/client/tree/v1.12.0"
             },
-            "time": "2026-09-24T20:09:16+00:00"
+            "time": "2026-12-17T03:42:28+00:00"
         },
         {
             "name": "woocommerce/action-scheduler",
