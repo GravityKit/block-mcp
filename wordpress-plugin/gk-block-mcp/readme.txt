@@ -123,7 +123,6 @@ Visit Settings → Block MCP. Set the score for a namespace to less than 10 to m
 = develop =
 
 #### 🔧 Updated
-
 * [Foundation](https://www.gravitykit.com/foundation/) to version 1.45.1.
 
 = 2.3.0 on December 10, 2026 =
